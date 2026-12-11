@@ -1,8 +1,7 @@
 <h1 align="center">Noa Bernier</h1>
 
 <p align="center">
-  Étudiant en <strong>BUT Informatique</strong> (IUT d'Amiens) · Alternant développeur chez <strong>Agisoft Engineering</strong><br/>
-  Objectif : <strong>cycle ingénieur IA en apprentissage</strong> — INSA Rouen TIIA / Polytech Lille ISIA, septembre 2027
+  Étudiant en <strong>BUT Informatique</strong> (IUT d'Amiens) · Alternant développeur chez <strong>Agisoft Engineering</strong>
 </p>
 
 <p align="center">
@@ -29,7 +28,7 @@ Je construis des outils IA que j'utilise tous les jours, et je les traite comme 
 | **[Learning Site Skills](https://github.com/BernierNoa/learning-site-skills)** | Skill pour Claude Code, Codex et Antigravity : un cours PDF devient un parcours progressif avec exercices, indices gradués et quiz corrigés. | Python (stdlib) · HTML/CSS/JS | [Démo en ligne](https://berniernoa.github.io/learning-site-skills/demo/) |
 | **Prédiction de vélos GBFS** *(en cours)* | Prédire si une station de vélos en libre-service sera vide dans 30 minutes (Lille, Rouen, Amiens), avec une régression logistique codée à la main. | Python · numpy | Collecte de données réelle depuis octobre 2026 · repo public bientôt |
 
-**Aussi** : `Tracer` — langage d'actions tactiques de football et rendu vidéo (monorepo privé, core Apache-2.0 en préparation) · [CodeGameJam2026](https://github.com/BernierNoa/CodeGameJam2026) — jeu Godot 4.5 réalisé en équipe.
+**Aussi** : [CodeGameJam2026](https://github.com/BernierNoa/CodeGameJam2026) — jeu Godot 4.5 réalisé en équipe.
 
 ## Ce que je sais faire
 
@@ -42,8 +41,6 @@ Je construis des outils IA que j'utilise tous les jours, et je les traite comme 
 ## En ce moment
 
 - **ML par la pratique** : je repars des maths (probabilités, algèbre linéaire) puis j'implémente une régression logistique en numpy avant de comparer à scikit-learn. Je veux pouvoir expliquer chaque ligne.
-- **Anglais** : préparation TOEIC (objectif INSA : 815), documentation technique en anglais.
-- **Objectif 2027** : rejoindre un cycle ingénieur IA en apprentissage avec un dossier vérifiable : notes, projets en production et code que je comprends.
 
 ## Principes d'ingénierie
 
