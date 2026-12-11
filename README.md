@@ -1,50 +1,56 @@
-<h1 align="center">Salut, je suis Noa 👋</h1>
+<h1 align="center">Noa Bernier</h1>
 
 <p align="center">
-  Étudiant en BUT Informatique (IUT d'Amiens) · Alternant chez Agisoft Engineering<br/>
+  Étudiant en <strong>BUT Informatique</strong> (IUT d'Amiens) · Alternant développeur chez <strong>Agisoft Engineering</strong><br/>
+  Objectif : <strong>cycle ingénieur IA en apprentissage</strong> — INSA Rouen TIIA / Polytech Lille ISIA, septembre 2027
+</p>
+
+<p align="center">
+  <strong>Français</strong> · <a href="README.en.md">English</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/BernierNoa">GitHub</a> ·
+  <a href="https://elevenlogs.app/">ElevenLogs</a> ·
+  <a href="https://berniernoa.github.io/learning-site-skills/demo/">Démo Learning Site Skills</a>
 </p>
 
 ---
 
-### 🎓 En ce moment
+Je construis des outils IA que j'utilise tous les jours, et je les traite comme des produits : CI, licences, documentation, gestion des erreurs et des quotas. Pas de démo jetable.
 
-- 🧑‍🎓 2ème année BUT Informatique à l'**IUT d'Amiens**, en alternance chez **Agisoft Engineering**
-- 🧠 Passionné d'IA et d'automatisation depuis un moment
-- 🌱 J'apprends le ML en pratiquant sur des projets concrets plutôt qu'en théorie pure
+## Projets
 
----
+| Projet | Ce que c'est | Stack | Preuve |
+|---|---|---|---|
+| **[Lumio](https://github.com/BernierNoa/Lumio)** | Poste de travail desktop pour agents de code : pilote Claude Code, Codex CLI et Antigravity CLI avec mes propres abonnements, sans lire mes identifiants. | Electron · React 19 · TypeScript strict | v0.5.0 · CI verte · MIT |
+| **[ElevenLogs](https://github.com/BernierNoa/ElevenLogs)** | Le Letterboxd du football : logger un match, élire un homme du match, suivre ses stats et son fil social. En production. | React 19 · Supabase (Postgres + RLS) · Clerk · PWA | [elevenlogs.app](https://elevenlogs.app/) · 29 migrations versionnées |
+| **[Learning Labs](https://github.com/BernierNoa/learning-labs)** | Plateforme auto-hébergée qui transforme des cours PDF en sites d'apprentissage interactifs, via des agents IA confinés et validés à chaque étape. | React · Fastify · SQLite · MCP · SSE | Multi-agents · relais de quota · contrats Zod |
+| **[Learning Site Skills](https://github.com/BernierNoa/learning-site-skills)** | Skill pour Claude Code, Codex et Antigravity : un cours PDF devient un parcours progressif avec exercices, indices gradués et quiz corrigés. | Python (stdlib) · HTML/CSS/JS | [Démo en ligne](https://berniernoa.github.io/learning-site-skills/demo/) |
+| **Prédiction de vélos GBFS** *(en cours)* | Prédire si une station de vélos en libre-service sera vide dans 30 minutes (Lille, Rouen, Amiens), avec une régression logistique codée à la main. | Python · numpy | Collecte de données réelle depuis octobre 2026 · repo public bientôt |
 
-### 🚀 Projets phares
+**Aussi** : `Tracer` — langage d'actions tactiques de football et rendu vidéo (monorepo privé, core Apache-2.0 en préparation) · [CodeGameJam2026](https://github.com/BernierNoa/CodeGameJam2026) — jeu Godot 4.5 réalisé en équipe.
 
-| Projet | Description |
-|---|---|
-| ⚽ **ElevenLogs** | Le "Letterboxd du football" — logging de matchs, notation communautaire, cartes partageables. React 19 · Supabase · Clerk |
-| 🏛️ **Olympe** | Système multi-agents personnel (orchestrateur + agents spécialisés : admin serveur, code, finance, contenu) tournant sur mon propre NAS |
-| 🎬 **video-use** | Fork personnalisé d'un outil de montage vidéo automatisé piloté par agent |
-| 🎮 **CodeGameJam2026** | Jeu réalisé en Game Jam (Godot/GDScript) |
+## Ce que je sais faire
 
-*(les repos non listés ici sont soit encore en développement privé, soit des projets d'école — n'hésite pas à explorer mes dépôts publics)*
+- **Langages** : TypeScript, Python, Delphi/Pascal, C#, C++, Java, Kotlin, SQL, GDScript
+- **Web & desktop** : React 19, Vite, Tailwind, Electron, Fastify, Expo/React Native
+- **Données & backend** : Supabase (Postgres, RLS, Edge Functions), SQL Server, SQLite, Clerk
+- **IA & agents** : Claude Code, Codex CLI, Antigravity, Ollama, MCP, orchestration multi-agents
+- **Ingénierie** : Git/GitHub Actions, Docker, tests, CI, licences, documentation
 
----
+## En ce moment
 
-### 🛠️ Stack & outils
+- **ML par la pratique** : je repars des maths (probabilités, algèbre linéaire) puis j'implémente une régression logistique en numpy avant de comparer à scikit-learn. Je veux pouvoir expliquer chaque ligne.
+- **Anglais** : préparation TOEIC (objectif INSA : 815), documentation technique en anglais.
+- **Objectif 2027** : rejoindre un cycle ingénieur IA en apprentissage avec un dossier vérifiable : notes, projets en production et code que je comprends.
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-![Supabase](https://img.shields.io/badge/-Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Delphi](https://img.shields.io/badge/-Delphi-CC342D?style=flat-square&logo=delphi&logoColor=white)
+## Principes d'ingénierie
 
----
-
-### 📊 Stats
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=BernierNoa&show_icons=true&theme=default&hide_border=true)
-![Top langages](https://github-readme-stats.vercel.app/api/top-langs/?username=BernierNoa&layout=compact&hide_border=true)
+1. **Comprendre avant d'automatiser.** Un modèle codé à la main avant une librairie ; un binaire officiel piloté avant un wrapper.
+2. **Rien de sensible sans validation humaine.** Permissions dans l'UI, actions irréversibles confirmées, agents confinés.
+3. **Finir et publier.** Version, CI, licence, documentation : un projet n'existe que s'il est utilisable et documenté.
 
 ---
 
-<p align="center"><i>Toujours en train de bricoler un side-project — n'hésite pas à jeter un œil aux repos ci-dessous 👇</i></p>
+<p align="center"><i>Portfolio et LinkedIn bientôt en ligne. En attendant, les dépôts épinglés sont les meilleurs points d'entrée.</i></p>
